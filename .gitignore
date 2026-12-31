@@ -1,0 +1,21 @@
+# Sensitive files & credentials (never commit these!)
+.env
+*.pem
+*.key
+*.ovpn
+*secrets*
+
+# Packet captures & large VM files
+*.pcap
+*.pcapng
+*.ova
+*.vdi
+*.vmdk
+*.iso
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc

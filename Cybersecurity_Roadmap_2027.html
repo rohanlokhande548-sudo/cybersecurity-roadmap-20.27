@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersecurity Roadmap 2027 — Basic to Job-Ready</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 12mm 10mm 12mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: #1e293b;
+      line-height: 1.38;
+      font-size: 9.4pt;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+    }
+
+    .cover-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #ffffff;
+      padding: 16px 20px;
+      border-radius: 9px;
+      margin-bottom: 12px;
+    }
+
+    .cover-banner .eyebrow {
+      font-size: 8pt;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+      color: #38bdf8;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .cover-banner h1 {
+      margin: 0 0 6px 0;
+      font-size: 18pt;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+
+    .cover-banner p {
+      margin: 0;
+      font-size: 9.2pt;
+      color: #cbd5e1;
+    }
+
+    .meta-strip {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 5px;
+      padding: 3px 8px;
+      font-size: 8pt;
+      color: #f8fafc;
+    }
+
+    h2 {
+      font-size: 12.2pt;
+      color: #0f172a;
+      border-left: 4px solid #0284c7;
+      padding-left: 9px;
+      margin: 12px 0 7px 0;
+      page-break-after: avoid;
+    }
+
+    h3 {
+      font-size: 10.5pt;
+      color: #0369a1;
+      margin: 10px 0 5px 0;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 6px 0;
+    }
+
+    ul, ol {
+      margin: 3px 0 6px 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 2px;
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 1px 4px;
+      border-radius: 3px;
+      font-size: 8.4pt;
+    }
+
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 6px 10px;
+      border-radius: 5px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 8.5pt;
+      margin: 4px 0 6px 0;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 9px;
+      margin: 8px 0 10px 0;
+    }
+
+    .card {
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      padding: 8px 10px;
+      background: #f8fafc;
+      font-size: 8.8pt;
+      break-inside: avoid;
+    }
+
+    .card-title {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 9.5pt;
+      margin-bottom: 4px;
+    }
+
+    .callout {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 8px 11px;
+      margin: 8px 0;
+      font-size: 9pt;
+      break-inside: avoid;
+    }
+
+    .callout-warn {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #d97706;
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin: 6px 0;
+      font-size: 8.7pt;
+      break-inside: avoid;
+    }
+
+    .quote-box {
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin: 6px 0 8px 0;
+      font-size: 8.7pt;
+      break-inside: avoid;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 5px 0 10px 0;
+      font-size: 8.6pt;
+    }
+
+    th {
+      background: #0f172a;
+      color: #ffffff;
+      text-align: left;
+      padding: 5px 7px;
+      font-weight: 600;
+    }
+
+    td {
+      border: 1px solid #cbd5e1;
+      padding: 4.5px 7px;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .day-col {
+      width: 72px;
+      font-weight: 700;
+      color: #0369a1;
+      white-space: nowrap;
+    }
+
+    .check-box {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border: 1.5px solid #64748b;
+      border-radius: 2px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    .week-banner {
+      background: #e0f2fe;
+      color: #0c4a6e;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 5px;
+      margin: 9px 0 5px 0;
+      font-size: 9.5pt;
+      page-break-after: avoid;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    .footer-note {
+      margin-top: 10px;
+      padding-top: 6px;
+      border-top: 1px solid #cbd5e1;
+      font-size: 8.2pt;
+      color: #64748b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cover-banner">
+    <div class="eyebrow">1st-Year BCA Professional Career Plan • Starting January 1, 2027</div>
+    <h1>Cybersecurity Roadmap: Basic to Job-Ready</h1>
+    <p>A market-aligned, daily 2-hour execution guide combining Pre-Jan Setup, LinkedIn Build-in-Public Strategy, a 31-Day Daily Action Plan, and a 14-Month Path to Internship &amp; Full-Time Readiness.</p>
+    <div class="meta-strip">
+      <div class="meta-pill"><strong>Commitment:</strong> 2 Hours / Day</div>
+      <div class="meta-pill"><strong>Method:</strong> 70% Hands-On Labs / 30% Theory</div>
+      <div class="meta-pill"><strong>Primary Target:</strong> SOC Analyst (L1) or Junior VAPT</div>
+      <div class="meta-pill"><strong>Proof of Work:</strong> GitHub + LinkedIn Daily Log</div>
+    </div>
+  </div>
+
+  <h2>Part 1: Pre-Jan 1 Setup Guide (Complete Before Dec 31)</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-title">1. Second Brain (Notes)</div>
+      <p>Use <strong>Obsidian</strong> (recommended, offline Markdown) or <strong>Notion</strong>. Create vault <code>CyberSec-Journey</code> with 6 folders:</p>
+      <ul>
+        <li><code>01-Networking</code></li>
+        <li><code>02-Linux</code></li>
+        <li><code>03-Windows</code></li>
+        <li><code>04-Python-Scripts</code></li>
+        <li><code>05-Lab-Writeups</code></li>
+        <li><code>06-Cheatsheets</code></li>
+      </ul>
+      <p>Add <code>Daily-Log.md</code>: Date | Topic | Commands | Fix | LinkedIn Status.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">2. GitHub Portfolio</div>
+      <p>Create a professional account (e.g., <code>firstname-lastname-sec</code>) and a <strong>Public</strong> repo named <code>cybersecurity-roadmap-2027</code> with folders:</p>
+      <ul>
+        <li><code>01-networking-notes/</code></li>
+        <li><code>02-linux-notes/</code></li>
+        <li><code>03-lab-writeups/</code></li>
+        <li><code>04-python-security-tools/</code></li>
+      </ul>
+      <p>Update <code>README.md</code> with your BCA year, start date (Jan 1, 2027), and goal.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">3. TryHackMe + Linux</div>
+      <p>Create a free account on <strong>tryhackme.com</strong> and install <strong>Wireshark</strong> on Windows.</p>
+      <p><strong>4–8 GB RAM → WSL2 (Fast):</strong> Open PowerShell as Admin &amp; run:</p>
+      <pre>wsl --install -d Ubuntu</pre>
+      <p>Restart PC, set username/password, then run <code>sudo apt update &amp;&amp; sudo apt upgrade -y</code>.</p>
+      <p><strong>8–16 GB RAM:</strong> VirtualBox + Ubuntu Desktop LTS (2–4 GB RAM, 2 CPU, 30–40 GB disk).</p>
+    </div>
+  </div>
+
+  <h2>Part 2: Daily 2-Hour Formula &amp; LinkedIn Strategy</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 140px;">Time Block</th>
+        <th style="width: 160px;">Activity</th>
+        <th>Exact Execution Rule</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>0:00 – 0:35</strong> (35m)</td>
+        <td>Concept &amp; Theory</td>
+        <td>Watch/read today's topic and take short bullet notes in Obsidian/Notion.</td>
+      </tr>
+      <tr>
+        <td><strong>0:35 – 1:35</strong> (60m)</td>
+        <td>Hands-On Lab</td>
+        <td>Terminal commands, OverTheWire Bandit, TryHackMe, Wireshark, or Python coding. No passive watching.</td>
+      </tr>
+      <tr>
+        <td><strong>1:35 – 2:00</strong> (25m)</td>
+        <td>Docs + LinkedIn</td>
+        <td>Clean up notes, push scripts/write-ups to GitHub, and publish your LinkedIn post.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="quote-box">
+    <strong>Professional LinkedIn Post Template (Avoid low-effort 1-line posts):</strong><br/>
+    <strong>Hook:</strong> <code>Day 05/365 of my Cybersecurity Journey | Why Linux File Permissions Matter</code><br/>
+    <strong>What I did:</strong> Today I spent 2 hours practicing Linux permissions (<code>chmod</code>, <code>chown</code>, <code>rwx</code>) on OverTheWire Bandit and Ubuntu.<br/>
+    <strong>Key Technical Takeaway:</strong> A single misconfigured <code>777</code> permission on a script or config file can let any local user read or modify critical data. Always apply Least Privilege.<br/>
+    <strong>Proof:</strong> Updated my GitHub cheatsheet [link] + terminal screenshot.<br/>
+    <em>Hashtags:</em> <code>#CyberSecurity #Linux #BCA #100DaysOfCybersecurity #LearningInPublic</code>
+  </div>
+
+  <div class="callout-warn">
+    <strong>LinkedIn OPSEC &amp; Profile Rules:</strong> (1) Set Headline to <em>"1st-Year BCA Student | Aspiring Cybersecurity Analyst | Linux, Networking &amp; Python | Learning in Public"</em> and pin your GitHub repo in Featured. (2) Before posting screenshots, redact your real home public IP, Wi-Fi password, email, or personal paths. (3) Write in your own clear words—recruiters value genuine effort over generic AI buzzwords.
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Part 3: January 2027 — Exact Day-by-Day Roadmap (Days 1–31)</h2>
+  <p><strong>Month 1 Goal:</strong> Master Linux CLI, core Networking, Wireshark packet inspection, and Windows security fundamentals.</p>
+
+  <div class="week-banner">Week 1: Linux Mastery (Jan 1 – Jan 7)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Concept (35 min)</th>
+        <th>Hands-On Lab (60 min)</th>
+        <th>GitHub &amp; LinkedIn (25 min)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 1<br/><small>Jan 1</small></td>
+        <td>OS basics &amp; Linux navigation (<code>pwd</code>, <code>ls -la</code>, <code>cd</code>, <code>man</code>)</td>
+        <td>Explore <code>/</code>, <code>/etc</code>, <code>/home</code>, <code>/var/log</code> in Ubuntu/WSL</td>
+        <td>Announce Day 1 + your 2027 roadmap commitment</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 2<br/><small>Jan 2</small></td>
+        <td>File operations (<code>touch</code>, <code>mkdir</code>, <code>cat</code>, <code>less</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>)</td>
+        <td>TryHackMe: <em>Linux Fundamentals Part 1</em></td>
+        <td>Log learned commands + 1 tip post</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 3<br/><small>Jan 3</small></td>
+        <td>Text search &amp; pipes (<code>grep</code>, <code>find</code>, <code>head</code>, <code>tail</code>, <code>|</code>, <code>&gt;</code>)</td>
+        <td>OverTheWire: <em>Bandit Levels 0–5</em></td>
+        <td>Share how pipes/grep speed up log hunting</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 4<br/><small>Jan 4</small></td>
+        <td>Permissions &amp; users (<code>chmod</code>, <code>chown</code>, <code>sudo</code>, <code>/etc/passwd</code>)</td>
+        <td>TryHackMe: <em>Linux Fundamentals Part 2</em></td>
+        <td>Explain Least Privilege &amp; why <code>chmod 777</code> is risky</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 5<br/><small>Jan 5</small></td>
+        <td>Processes &amp; packages (<code>ps aux</code>, <code>top</code>, <code>kill</code>, <code>systemctl</code>, <code>apt</code>)</td>
+        <td>OverTheWire: <em>Bandit Levels 6–10</em></td>
+        <td>Post on monitoring running processes</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 6<br/><small>Jan 6</small></td>
+        <td>Linux net tools &amp; archives (<code>ip a</code>, <code>ss -tulnp</code>, <code>curl</code>, <code>tar</code>)</td>
+        <td>THM <em>Linux Fundamentals 3</em> + Bandit <em>11–14</em></td>
+        <td>Show how <code>ss -tulnp</code> reveals open ports</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 7<br/><small>Jan 7</small></td>
+        <td><strong>Week 1 Review</strong> (no new topic)</td>
+        <td>Test yourself on all Week 1 commands without notes</td>
+        <td>Push <code>linux-basics-cheatsheet.md</code> to GitHub + Recap post</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="week-banner">Week 2: Networking Foundations (Jan 8 – Jan 14)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Concept (35 min)</th>
+        <th>Hands-On Lab (60 min)</th>
+        <th>GitHub &amp; LinkedIn (25 min)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 8<br/><small>Jan 8</small></td>
+        <td>LAN, WAN, Routers, Switches, MAC vs. IP</td>
+        <td>TryHackMe: <em>What is Networking?</em></td>
+        <td>Post: MAC vs. IP address in simple terms</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 9<br/><small>Jan 9</small></td>
+        <td>OSI (7 Layers) vs. TCP/IP (4 Layers)</td>
+        <td>TryHackMe: <em>Intro to LAN</em></td>
+        <td>Share a real-world OSI layer example</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 10<br/><small>Jan 10</small></td>
+        <td>IPv4, Public vs. Private IPs, CIDR &amp; Subnet Mask</td>
+        <td>Inspect <code>ipconfig</code> / <code>ip a</code> (gateway &amp; subnet)</td>
+        <td>Post: Why private IPs need NAT</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 11<br/><small>Jan 11</small></td>
+        <td>TCP vs. UDP &amp; 3-Way Handshake (SYN, SYN-ACK, ACK)</td>
+        <td>TryHackMe: <em>Packets &amp; Frames</em></td>
+        <td>Explain TCP reliability vs. UDP speed</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 12<br/><small>Jan 12</small></td>
+        <td>Core Ports (21, 22, 23, 25, 53, 80, 110, 143, 443, 445, 3389)</td>
+        <td>Build port-table note + run <code>ss -tulnp</code></td>
+        <td>Share top 5 risky ports if exposed publicly</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 13<br/><small>Jan 13</small></td>
+        <td>DNS (A, AAAA, MX, TXT, CNAME) &amp; DHCP (DORA)</td>
+        <td>Run <code>nslookup</code> and <code>dig</code> on 5 domains</td>
+        <td>Post: Why DNS is called the phonebook of the internet</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 14<br/><small>Jan 14</small></td>
+        <td><strong>Week 2 Review</strong></td>
+        <td>Write full flow: <em>"What happens when you open a URL?"</em></td>
+        <td>Push Networking Notes + URL flow to GitHub + Recap post</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <div class="week-banner">Week 3: Web Protocols, Wireshark &amp; Scanning (Jan 15 – Jan 21)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Concept (35 min)</th>
+        <th>Hands-On Lab (60 min)</th>
+        <th>GitHub &amp; LinkedIn (25 min)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 15<br/><small>Jan 15</small></td>
+        <td>HTTP vs. HTTPS (Methods, Status Codes, Headers, TLS)</td>
+        <td>Inspect requests with <code>curl -v</code> &amp; Browser DevTools</td>
+        <td>Post: HTTP status codes every security learner should know</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 16<br/><small>Jan 16</small></td>
+        <td>Wireshark basics &amp; display filters (<code>dns</code>, <code>http</code>, <code>ip.addr</code>)</td>
+        <td>Capture live DNS &amp; HTTP traffic on Wireshark</td>
+        <td>Share 3 essential Wireshark filters</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 17<br/><small>Jan 17</small></td>
+        <td>Following TCP streams &amp; spotting plaintext traffic</td>
+        <td>TryHackMe: <em>Wireshark: The Basics</em></td>
+        <td>Explain why HTTP exposes data vs. HTTPS</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 18<br/><small>Jan 18</small></td>
+        <td>Firewalls (Stateful/Stateless), NAT, VPNs &amp; Proxies</td>
+        <td>Check Windows Defender Firewall / Linux <code>ufw</code> rules</td>
+        <td>Post: How a firewall decides Allow vs. Deny</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 19<br/><small>Jan 19</small></td>
+        <td>Nmap scanning theory (<code>-sS</code>, <code>-sT</code>, <code>-sV</code>, <code>-p-</code>)</td>
+        <td>Scan <strong>only</strong> <code>scanme.nmap.org</code> or your local VM</td>
+        <td>Share ethical scanning rule + Nmap syntax</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 20<br/><small>Jan 20</small></td>
+        <td>SSH &amp; key-based authentication vs. passwords</td>
+        <td>THM <em>Extending Your Network</em> + Bandit <em>15–18</em></td>
+        <td>Post: Why SSH keys beat passwords</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 21<br/><small>Jan 21</small></td>
+        <td><strong>Week 3 Review</strong></td>
+        <td>Write a Wireshark mini-report (redact your personal IPs)</td>
+        <td>Push Wireshark write-up to GitHub + Week 3 Recap post</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="week-banner">Week 4: Windows Fundamentals &amp; Security Core (Jan 22 – Jan 31)</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Concept (35 min)</th>
+        <th>Hands-On Lab (60 min)</th>
+        <th>GitHub &amp; LinkedIn (25 min)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 22<br/><small>Jan 22</small></td>
+        <td>Windows Architecture, NTFS Permissions, UAC</td>
+        <td>TryHackMe: <em>Windows Fundamentals 1</em></td>
+        <td>Post: Standard user vs. Admin risk</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 23<br/><small>Jan 23</small></td>
+        <td>Services, Task Manager, Registry (<code>HKLM</code>, <code>HKCU</code>)</td>
+        <td>TryHackMe: <em>Windows Fundamentals 2</em></td>
+        <td>Explain how malware uses Registry persistence</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 24<br/><small>Jan 24</small></td>
+        <td>Windows Event Viewer (Event IDs <code>4624</code>, <code>4625</code>)</td>
+        <td>Inspect Security &amp; System logs in Event Viewer</td>
+        <td>Post: How SOC analysts detect brute-force via Event 4625</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 25<br/><small>Jan 25</small></td>
+        <td>PowerShell for Security (<code>Get-Process</code>, <code>Get-Service</code>, <code>Get-WinEvent</code>)</td>
+        <td>Run 5 inspection commands &amp; log outputs</td>
+        <td>Share 5 PowerShell commands for triage</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 26<br/><small>Jan 26</small></td>
+        <td>CIA Triad, Hashing (SHA-256) vs. Encryption (AES/RSA)</td>
+        <td>Verify file integrity with <code>sha256sum</code> / <code>Get-FileHash</code></td>
+        <td>Post: Difference between Hashing &amp; Encryption</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 27<br/><small>Jan 27</small></td>
+        <td>Phishing anatomy (SPF, DKIM, DMARC, headers)</td>
+        <td>TryHackMe: <em>Phishing Analysis Fundamentals</em></td>
+        <td>Share 3 signs of a spoofed email</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 28<br/><small>Jan 28</small></td>
+        <td><strong>Week 4 Review</strong></td>
+        <td>Compile Windows Event IDs &amp; PowerShell cheatsheet</td>
+        <td>Push cheatsheet to GitHub + Week 4 Recap</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 29<br/><small>Jan 29</small></td>
+        <td><strong>Month 1 Capstone (Part 1)</strong></td>
+        <td>Finish remaining THM <em>Pre-Security</em> / beginner PCAP lab</td>
+        <td>Draft findings &amp; screenshots</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 30<br/><small>Jan 30</small></td>
+        <td><strong>Month 1 Capstone (Part 2)</strong></td>
+        <td>Write <code>month-1-foundations.md</code> linking all 4 cheatsheets</td>
+        <td>Push full Month-1 Portfolio to GitHub</td>
+      </tr>
+      <tr>
+        <td class="day-col"><span class="check-box"></span>Day 31<br/><small>Jan 31</small></td>
+        <td><strong>Audit &amp; Rest</strong></td>
+        <td>Review weak topics; pin GitHub repo on LinkedIn Featured</td>
+        <td>Publish: <em>"31 Days of Cybersecurity: Everything I Learned"</em></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h2>Part 4: Months 2–14 Execution Plan (2 Hours / Day to Job-Ready)</h2>
+  <p>Keep the exact same <strong>35m theory + 60m hands-on + 25m GitHub/LinkedIn</strong> daily rhythm from February 2027 onward.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 135px;">Timeline</th>
+        <th style="width: 155px;">Phase</th>
+        <th>What to Learn &amp; Platforms</th>
+        <th>Proof-of-Work Output (GitHub + LinkedIn)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Feb – Mar 2027</strong><br/><small>Months 2–3</small></td>
+        <td><strong>Python &amp; Web Internals</strong></td>
+        <td>Python (files, regex, <code>requests</code>), Bash scripting, HTML/JS/HTTP/SQL basics (<em>Automate the Boring Stuff</em> + BCA syllabus).</td>
+        <td>Build 2 Python security tools on GitHub: (1) Failed-Login Log Parser, (2) HTTP Security Header Checker.</td>
+      </tr>
+      <tr>
+        <td><strong>Apr – May 2027</strong><br/><small>Months 4–5</small></td>
+        <td><strong>Core Security Theory</strong></td>
+        <td>Professor Messer <em>CompTIA Security+ (SY0-701)</em> free videos + THM <em>Cyber Security 101</em> + MITRE ATT&amp;CK &amp; OWASP Top 10.</td>
+        <td>Clean Security+ domain summary notes + OWASP Top 10 breakdown repository.</td>
+      </tr>
+      <tr>
+        <td><strong>Jun – Sep 2027</strong><br/><small>Months 6–9</small></td>
+        <td><strong>Specialization Lane</strong><br/><small>(Pick ONE)</small></td>
+        <td><strong>Option A (SOC / Blue Team — Highest Job Volume):</strong> THM <em>SOC Level 1</em>, Splunk SPL, Wazuh, Sysmon, LetsDefend, CyberDefenders.<br/><strong>Option B (Web VAPT / AppSec):</strong> PortSwigger Web Security Academy (free), Burp Suite, OWASP Juice Shop, THM <em>Jr Pentester</em>.</td>
+        <td><strong>Option A:</strong> VirtualBox SIEM Home Lab (Windows + Linux → Wazuh/Splunk) + Incident Report.<br/><strong>Option B:</strong> 5 clean VAPT Vulnerability Reports on GitHub.</td>
+      </tr>
+      <tr>
+        <td><strong>Oct – Dec 2027</strong><br/><small>Months 10–12</small></td>
+        <td><strong>Cloud, AD &amp; AI Security</strong></td>
+        <td>AWS/Azure Free Tier (IAM, storage permissions, CloudTrail/Monitor), Active Directory fundamentals (Users, GPO, Kerberos), AI-assisted detection &amp; GenAI risks.</td>
+        <td>Cloud IAM hardening write-up + Active Directory attack/defense lab notes.</td>
+      </tr>
+      <tr>
+        <td><strong>Jan – Mar 2028</strong><br/><small>Months 13–14</small></td>
+        <td><strong>Internship &amp; Job Readiness</strong></td>
+        <td>1-page ATS resume, mock SOC/VAPT technical interviews, apply to internships (LinkedIn, Internshala, MSSPs). Optional student-discounted <strong>Security+</strong> or <strong>BTL1 / PJPT</strong>.</td>
+        <td>3 pinned flagship GitHub projects, active LinkedIn technical posts, and 2nd/3rd-year cybersecurity internship applications.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Market Tip for Freshers:</strong> Do not waste money on expensive paid certifications in Year 1 or bootcamps claiming "100% job guarantee." Master free labs first, build verifiable projects on GitHub, and save certification budgets for <strong>CompTIA Security+</strong> (HR filter with student discount) or <strong>BTL1 / PJPT</strong> (hands-on exam) right before internship and placement season.
+  </div>
+
+  <div class="footer-note">
+    Cybersecurity Roadmap (2027–2028) • Daily 2-Hour System • Stay consistent, document everything, and build in public.
+  </div>
+
+</body>
+</html>
